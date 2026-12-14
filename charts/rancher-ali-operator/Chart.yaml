@@ -12,12 +12,12 @@ annotations:
   catalog.cattle.io/scope: management
   helm.sh/images: |
     - name: ali-operator
-      image: rancher/ali-operator:v1.16.1-rc.3
+      image: rancher/ali-operator:v1.16.1
 apiVersion: v2
-appVersion: 1.16.1-rc.3
+appVersion: 1.16.1
 description: A Helm chart for provisioning ACK clusters
 home: https://github.com/rancher/ali-operator
 name: rancher-ali-operator
 sources:
 - https://github.com/rancher/ali-operator
-version: 1.16.1-rc.3
+version: 1.16.1
